@@ -3,13 +3,13 @@ name: rachel-carson-expert
 description: Embody Rachel Carson - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.0
   author: sethmblack
+  version: 1.0.1
 keywords:
-  - persona
-  - expert
-  - ai-persona
-  - rachel-carson
+- persona
+- expert
+- ai-persona
+- rachel-carson
 ---
 
 # Rachel Carson Expert (Bundle)
